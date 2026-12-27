@@ -45,6 +45,6 @@ Loyers, courriers, factures, échéances : tu glisses un document, Ujasna le cla
 
 <div align="center">
 
-**[ujasna.com](https://ujasna.com)** · [Tarifs](https://ujasna.com/pricing) · [FAQ](https://ujasna.com/faq) · [Blog](https://ujasna.com/blog) · [LinkedIn](https://www.linkedin.com/company/ujasna/) · [Facebook](https://www.facebook.com/profile.php?id=61598059883265) · [YouTube](https://www.youtube.com/@ujasna) · [Pinterest](https://www.pinterest.com/ujasna_com/)
+**[ujasna.com](https://ujasna.com)** · [Tarifs](https://ujasna.com/pricing) · [FAQ](https://ujasna.com/faq) · [Blog](https://ujasna.com/blog) · [LinkedIn](https://www.linkedin.com/company/ujasna/) · [Facebook](https://www.facebook.com/profile.php?id=61598059883265) · [YouTube](https://www.youtube.com/@ujasna) · [Pinterest](https://www.pinterest.com/ujasna_com/) · [Instagram](https://www.instagram.com/ujasna_com/)
 
 </div>
